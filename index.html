@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Attributes Demo</title>
+    <script>
+        // Function that runs when the page loads
+        function welcomeMessage() {
+            alert("Welcome to my page!");
+        }
+
+        // Function to change background color of 1st paragraph when mouse enters
+        function changeFirstParaColor() {
+            document.getElementById("para1").style.backgroundColor = "lightblue";
+        }
+
+
+        // Function to change background color of 3rd paragraph when mouse enters 1st paragraph
+        function changeThirdParaColor() {
+            document.getElementById("para3").style.backgroundColor = "lightgreen";
+    }
+
+       // Function to respond to double-click on 2nd paragraph
+        function alertSecondPara() {
+            alert("You double clicked the 2nd paragraph!");
+    }
+
+      // Function for unique event handler on 4th paragraph (using onmousedown)
+        function uniqueEventHandler() {
+            document.getElementById("para4").style.textDecoration = "underline";
+            document.getElementById("para4").style.color = "lightpink";
+    }
+    </script>
+</head>
+<body onload="welcomeMessage()">
+    <h1>WELCOMEMMEME TO MY PAGE</h1>
+    <p id="para1" onmouseenter="changeFirstParaColor(); changeThirdParaColor">
+        This is the first paragraph. Hover over me to change my background color and also the third paragraph.
+    </p>
+
+   <p id="para2" ondblclick="alertSecondPara()">
+        This is the second paragraph. Double-click me to see an alert.
+   </p> 
+
+   <p id="para3">
+    This is the third paragraph. Its background changes when you hover over the first paragraph.
+  </p>
+
+  <p id="para4" onmousedown="uniqueEventHandler()">
+    This is the fourth paragraph. Press and hold the mouse button down on me to change my style.
+  </p>
+
+</body>
+</html>
